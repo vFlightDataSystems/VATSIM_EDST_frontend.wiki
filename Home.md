@@ -1,4 +1,4 @@
-# FE-BUDDY ROADMAP
+# vEDST ROADMAP
 
 
 The following is a list of features that we are considering or actively working on. These items are placed in somewhat of a priority order but is not strictly held to that order.
