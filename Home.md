@@ -1,1 +1,42 @@
-Testing all of the tests for testing purposes.
+# FE-BUDDY ROADMAP
+
+
+The following is a list of features that we are considering or actively working on. These items are placed in somewhat of a priority order but is not strictly held to that order.
+
+---
+
+- [ ] Create GUI for users to select their ARTCC and sectors.
+  - EDST data should only display for selected sectors
+  - Only a single person should be allowed to own a sector unless that second person is indicated as a D-Side/Controller Assistant. Data should be identical between these two controllers.
+  - TMU or another controller should be able to monitor sector data but not specifics such as specific conflict detection, free text area notes, VCI, Posting area, etc...
+  - If an entry is made into the EDST as if the the aircraft was suppose to enter the selected sectors, but now has changed course and altitude and will no longer enter, the entry should grey out.
+
+- [ ] Toggle between actual filed routing vs EDST parsed routing
+  - Anywhere displaying the aircraft's route should have a button or something quick and easy that will display Raw VATSIM Route information.
+
+- [ ] Easy Copy to Clipboard Routes
+  - Until there is client/server syncing in place, give the user the ability to quickly copy the route after a change has been made so they may paste it into their client.
+
+- [ ] Appropriate Route-Change syncing.
+  - As of right now, if the controller makes a change to the routing or other data on the network, it does not reflect in the EDST. Ex: Changing and arrival of an aircraft. The old routing will stay in the EDST.
+
+- [ ] Window sizing
+  - Scaling should remain consistent for a certain monitor size or higher. (This may already be the case)
+  - ACL and DEP list should size and move independently.
+
+- [ ] Refreshing of page should have option to keep old data
+  - After the user does a lot of work to organize their EDST, putting people in SPA, highlighting, VCI, etc... if the page refreshes by accident or purpose, give the user the ability to keep their current "Settings".
+
+- [ ] Conflict detection R/Y/A
+  - Bring Raaj Patel and Mike Evans in as consultants for this one, as they may already have this logic completed for the most part.
+
+- [ ] Boundary Crossing Sorting
+  - Ability to sort list by boundary crossing times
+  - Also can now change the parameter that decides if an entry is input into the EDST. This should be 30min or less from the boundary.
+
+- [ ] Remarks Toggle
+  - Asterisk on the left of the route and highlight yellow if a new entry is made to the EDST and they have remarks.
+  - Click on asterisk to display remarks instead of route string.
+  - Asterisk turns back grey once remarks are viewed.
+
+**MORE TO ADD LATER**...
