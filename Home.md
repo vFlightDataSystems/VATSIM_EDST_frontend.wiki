@@ -1,9 +1,32 @@
+# vEDST CONTRIBUTORS
+
+If I have missed you, please report an issue or write me to add you to this list.
+
+- [ ] Milan Kroemer
+  - Main/Original Author
+- [ ] Kyle Sanders
+  - Project Manager
+  - Consultant (Real World Functionality)
+- [ ] Jackson Pfeffer
+  - Consultant (Info Tech)
+  - General Debugging
+- [ ] Nikolas Boling
+  - Consultant (Info Tech)
+- [ ] Erik Quinn
+  - Consultant (Real World Functionality)
+- [ ] Dominic Nguyen
+  - Consultant (Real World Functionality)
+
+
+
+---
+
+
+
 # vEDST ROADMAP
 
 
 The following is a list of features that we are considering or actively working on. These items are placed in somewhat of a priority order but is not strictly held to that order.
-
----
 
 - [ ] Create GUI for users to select their ARTCC and sectors.
   - EDST data should only display for selected sectors
