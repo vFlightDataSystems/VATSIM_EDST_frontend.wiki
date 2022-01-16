@@ -16,6 +16,8 @@ If I have missed you, please report an issue or write me to add you to this list
   - Consultant (Real World Functionality)
 - [ ] Dominic Nguyen
   - Consultant (Real World Functionality)
+- [ ] John Lewis
+  - VCI icon creation
 
 
 
