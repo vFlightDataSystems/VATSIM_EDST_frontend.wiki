@@ -64,4 +64,8 @@ The following is a list of features that we are considering or actively working 
   - Click on asterisk to display remarks instead of route string.
   - Asterisk turns back grey once remarks are viewed.
 
+- [ ] Feature Explanations
+  - Should be a toggle that is on by default in the display or settings.
+  - When the user hovers their cursor over a button or area of significance that is not easily interpreted, have a quick explanation pop-up about that button or feature.
+
 **MORE TO ADD LATER**...
