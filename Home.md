@@ -6,16 +6,16 @@ If I have missed you, please report an issue or write me to add you to this list
   - Main/Original Author
 - [ ] Kyle Sanders
   - Project Manager
-  - Consultant (Real World Functionality)
+  - Advisor
 - [ ] Jackson Pfeffer
   - Consultant (Info Tech)
   - General Debugging
 - [ ] Nikolas Boling
   - Consultant (Info Tech)
 - [ ] Erik Quinn
-  - Consultant (Real World Functionality)
+  - Advisor
 - [ ] Dominic Nguyen
-  - Consultant (Real World Functionality)
+  - Advisor
 - [ ] John Lewis
   - VCI icon creation
 
