@@ -41,9 +41,11 @@ The following is a list of features that we are considering or actively working 
 
 - [X] `Done. Requires testing.` Easy Copy to Clipboard Routes
   - Until there is client/server syncing in place, give the user the ability to quickly copy the route after a change has been made so they may paste it into their client.
+  - Once the user amends a routing via either a click on a waypoint, or typing in the route menu and selecting ENTER, the route string (including FRD should copy to the users computer clipboard so they can then go past it into the routing section of the aircraft in the RADAR client.
 
 - [X] `Done. Requires testing.` Appropriate Route-Change syncing
   - As of right now, if the controller makes a change to the routing or other data on the network, it does not reflect in the EDST. Ex: Changing an arrival of an aircraft. The old routing will stay in the EDST.
+  - Check and sync flight plan data (altitude, routing, etc...) every 15 seconds with the VATSIM network data. If user amends any data via vEDST, stop syncing with that aircraft for at least 1min before syncing that flight again. This will give the user time to make the actual change on the network.
 
 - [ ] Window sizing
   - Scaling should remain consistent for a certain monitor size or higher. (This may already be the case)
