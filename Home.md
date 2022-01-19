@@ -39,11 +39,11 @@ The following is a list of features that we are considering or actively working 
 - [ ] Toggle between actual filed routing vs EDST parsed routing
   - Anywhere displaying the aircraft's route should have a button or something quick and easy that will display Raw VATSIM Route information.
 
-- [ ] Easy Copy to Clipboard Routes
+- [X] Easy Copy to Clipboard Routes
   - Until there is client/server syncing in place, give the user the ability to quickly copy the route after a change has been made so they may paste it into their client.
 
-- [ ] Appropriate Route-Change syncing.
-  - As of right now, if the controller makes a change to the routing or other data on the network, it does not reflect in the EDST. Ex: Changing and arrival of an aircraft. The old routing will stay in the EDST.
+- [X] Appropriate Route-Change syncing.
+  - As of right now, if the controller makes a change to the routing or other data on the network, it does not reflect in the EDST. Ex: Changing an arrival of an aircraft. The old routing will stay in the EDST.
 
 - [ ] Window sizing
   - Scaling should remain consistent for a certain monitor size or higher. (This may already be the case)
