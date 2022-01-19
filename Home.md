@@ -36,15 +36,14 @@ The following is a list of features that we are considering or actively working 
   - TMU or another controller should be able to monitor sector data but not specifics such as specific conflict detection, free text area notes, VCI, Posting area, etc...
   - If an entry is made into the EDST as if the the aircraft was suppose to enter the selected sectors, but now has changed course and altitude and will no longer enter, the entry should grey out.
 
-- [ ] Toggle between actual filed routing vs EDST parsed routing
-  - Anywhere displaying the aircraft's route should have a button or something quick and easy that will display Raw VATSIM Route information.
+- [X] `Done` Toggle between actual filed routing vs EDST parsed routing
+  - Right Click in the Remarks asterisk box to toggle.
 
 - [X] `Done. Requires testing.` Easy Copy to Clipboard Routes
-  - Until there is client/server syncing in place, give the user the ability to quickly copy the route after a change has been made so they may paste it into their client.
-  - Once the user amends a routing via either a click on a waypoint, or typing in the route menu and selecting ENTER, the route string (including FRD should copy to the users computer clipboard so they can then go past it into the routing section of the aircraft in the RADAR client.
+  - Once the user amends a routing via either a click on a waypoint, or typing in the route menu and selecting ENTER, or selecting "AMEND" in the plan display, the route string (including FRD should copy to the users computer clipboard so they can then go past it into the routing section of the aircraft in the RADAR client.
+  - Right clicking on the FRD in the Route menu will copy only the FRD to the clipboard.
 
 - [X] `Done. Requires testing.` Appropriate Route-Change syncing
-  - As of right now, if the controller makes a change to the routing or other data on the network, it does not reflect in the EDST. Ex: Changing an arrival of an aircraft. The old routing will stay in the EDST.
   - Check and sync flight plan data (altitude, routing, etc...) every 15 seconds with the VATSIM network data. If user amends any data via vEDST, stop syncing with that aircraft for at least 1min before syncing that flight again. This will give the user time to make the actual change on the network.
 
 - [ ] Window sizing
