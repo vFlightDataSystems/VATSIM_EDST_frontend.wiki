@@ -60,7 +60,7 @@ The following is a list of features that we are considering or actively working 
   - Ability to sort list by boundary crossing times
   - Also can now change the parameter that decides if an entry is input into the EDST. This should be 30min or less from the boundary.
 
-- [ ] Remarks Toggle
+- [X] Remarks Toggle
   - Asterisk on the left of the route and highlight yellow if a new entry is made to the EDST and they have remarks.
   - Click on asterisk to display remarks instead of route string.
   - Asterisk turns back grey once remarks are viewed.
