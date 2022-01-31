@@ -31,7 +31,7 @@ If I have missed you, please report an issue or write me to add you to this list
 The following is a list of features that we are considering or actively working on. These items are placed in somewhat of a priority order but is not strictly held to that order.
 
 - [ ] Log-In
-  - Some sort of security should be created so that some 9 year old that does a random google, comes accross this resource, doesn't go in and start putting aircraft in the hold during an event.
+  - Some sort of security should be created so that some 9 year old that does a random google, comes across this resource, doesn't go in and start putting aircraft in the hold during an event.
   - VATSIM/USA SSO would be ideal but we may have to wait on that until we have proper recognition from these organizations.
   - Until then, maybe we can have our own closed beta and use Google Log-in with our own database of who has access and what kind.
 
@@ -39,15 +39,15 @@ The following is a list of features that we are considering or actively working 
   - EDST data should only display for selected sectors
   - Only a single person should be allowed to own a sector unless that second person is indicated as a D-Side/Controller Assistant. Data should be identical between these two controllers.
   - TMU or another controller should be able to monitor sector data but not specifics such as specific conflict detection, free text area notes, VCI, Posting area, etc...
-  - If an entry is made into the EDST as if the the aircraft was suppose to enter the selected sectors, but now has changed course and altitude and will no longer enter, the entry should grey out.
+  - If an entry is made into the EDST as if the the aircraft was suppose to enter the selected sectors, but now has changed course and altitude and will no longer enter, the entry should gray out.
 
 - [ ] GUI for FE's to input/edit Facility boundaries and stratums.
   - Similar to the ZLC boundary info, we should have it for all ARTCCs
   - There should be a separate entry area for Terminal Facilities so that vEDST knows where the approach control areas are. This will be used later for route analyzation and departure list logic. 
 
 - [ ] Sector Split Management
-  - If a ARTCC has 8 sectors, JOHN logs on and takes/selects all 8. Now if they want JAMES to take some sectors from him (6, 7, & 8), JAMES selects those... there should be promt verifying that JAMES wants and has the authority to "TAKE" those sectors from JOHN prior to allowing it.
-  - Once complete, JOHN will no longer have those sectors "selected" in the sector selector, and any entires he already has in his EDST for those sectors shoudl grey out.
+  - If a ARTCC has 8 sectors, JOHN logs on and takes/selects all 8. Now if they want JAMES to take some sectors from him (6, 7, & 8), JAMES selects those... there should be prompt verifying that JAMES wants and has the authority to "TAKE" those sectors from JOHN prior to allowing it.
+  - Once complete, JOHN will no longer have those sectors "selected" in the sector selector, and any entries he already has in his EDST for those sectors should gray out.
   - Further development: FEs can provide "Profiles" for ease of selection. In the profile name, the splits they are wanting is indicated as such. In the following example, the CTR is split north and south, but the user wants to take the northern sectors: ProfileName="N/S Split(N)", SelectedSectors="01,03,22,"
   
 - [ ] Sector Team features
@@ -55,7 +55,7 @@ The following is a list of features that we are considering or actively working 
   - If Assisting, then the new user's EDST should load in the exact same manner as the current users. From this point on Management Aspects such as highlighting, free text area, remarks indications, holding, SPA/NPA/Suspense locations, Sort mode and sort by aspects, etc... should look exactly the same as if they were both working off of the same computer/monitor.
     - Ideally, both users would have complete control over what happens but if that isn't possible due to server delays and all, then the Assistant controller should be the one to have primary authority over the EDST, as that is their primary job.
   - A logic should be built in to not allow a new user to select any sectors of another controller while also selecting a new sector not selected by the other.
-    - May be a good idea to do a check for this the moment a new user selects a sector already in use. If the user is going to be an assitant to that other controller, it could just auto-fill the rest of the sectors that other controller has selected.
+    - May be a good idea to do a check for this the moment a new user selects a sector already in use. If the user is going to be an assistant to that other controller, it could just auto-fill the rest of the sectors that other controller has selected.
   - While we are at it, might as well allow a "monitoring" mode that will allow someone to select any sectors they want but doesn't allow management aspects to be synced. This would be helpful for ECs, TMU, Command Center, and general observers.
 
 - [ ] Departure List Logic.
@@ -91,15 +91,15 @@ The following is a list of features that we are considering or actively working 
 - [X] `Done.` Remarks Toggle
   - Asterisk on the left of the route and highlight yellow if a new entry is made to the EDST and they have remarks.
   - Click on asterisk to display remarks instead of route string.
-  - Asterisk turns back grey once remarks are viewed.
+  - Asterisk turns back gray once remarks are viewed.
 
 - [ ] Feature Explanations `partially complete. requires more buttons and areas to be explained`
   - When the user holds down "SHIFT" and then hovers their cursor over a button or area of significance that is not easily interpreted, have a quick explanation pop-up about that button or feature.
 
 - [ ] Preferred routing customization per ARTCC
-  - A UI should be created for ARTCC FEs and management to surpress, create, or edit the preferred routing data bases (including AAR/ADR/PFR).
+  - A UI should be created for ARTCC FEs and management to suppress, create, or edit the preferred routing data bases (including AAR/ADR/PFR).
     - This should be a live edit, as this will be most useful during events.
-	- A "Surpress All" and "Activate All" option should be available.
+	- A "Suppress All" and "Activate All" option should be available.
 	- should have the framework set up to accept preferred route strings from
       - (a) airport/group to airport/group,
       - (b) airport/group to a certain fix/airway,
