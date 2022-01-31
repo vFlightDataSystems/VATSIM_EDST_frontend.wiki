@@ -40,11 +40,11 @@ The following is a list of features that we are considering or actively working 
   - Right Click in the Remarks asterisk box to toggle.
   - VATSIM Icon in the Route Menu to toggle
 
-- [X] `Done. Requires testing.` Easy Copy to Clipboard Routes
+- [X] `Done.` Easy Copy to Clipboard Routes
   - Once the user amends a routing via either a click on a waypoint, or typing in the route menu and selecting ENTER, or selecting "AMEND" in the plan display, the route string (including FRD should copy to the users computer clipboard so they can then go past it into the routing section of the aircraft in the RADAR client.
   - Right clicking on the FRD in the Route menu will copy only the FRD to the clipboard.
 
-- [X] `Done. Requires testing.` Appropriate Route-Change syncing
+- [X] `Done.` Appropriate Route-Change syncing
   - Check and sync flight plan data (altitude, routing, etc...) every 15 seconds with the VATSIM network data. If user amends any data via vEDST, stop syncing with that aircraft for at least 1min before syncing that flight again. This will give the user time to make the actual change on the network.
 
 - [ ] Window sizing
@@ -61,7 +61,7 @@ The following is a list of features that we are considering or actively working 
   - Ability to sort list by boundary crossing times
   - Also can now change the parameter that decides if an entry is input into the EDST. This should be 30min or less from the boundary.
 
-- [X] Remarks Toggle
+- [X] `Done.` Remarks Toggle
   - Asterisk on the left of the route and highlight yellow if a new entry is made to the EDST and they have remarks.
   - Click on asterisk to display remarks instead of route string.
   - Asterisk turns back grey once remarks are viewed.
