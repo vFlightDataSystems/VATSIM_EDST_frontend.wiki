@@ -38,6 +38,7 @@ The following is a list of features that we are considering or actively working 
 
 - [X] `Done` Toggle between actual filed routing vs EDST parsed routing
   - Right Click in the Remarks asterisk box to toggle.
+  - VATSIM Icon in the Route Menu to toggle
 
 - [X] `Done. Requires testing.` Easy Copy to Clipboard Routes
   - Once the user amends a routing via either a click on a waypoint, or typing in the route menu and selecting ENTER, or selecting "AMEND" in the plan display, the route string (including FRD should copy to the users computer clipboard so they can then go past it into the routing section of the aircraft in the RADAR client.
