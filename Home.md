@@ -1,6 +1,6 @@
 # vEDST CONTRIBUTORS
 
-If I have missed you, please report an issue or write me to add you to this list.
+If I have missed you, please write a PM to Milan or Kyle to be added to this list.
 
 - [ ] Milan Kroemer
   - Main/Original Author
@@ -85,7 +85,7 @@ The following is a list of features that we are considering or actively working 
   - Bring Raaj Patel and Mike Evans in as consultants for this one, as they may already have this logic completed for the most part.
 
 - [ ] Boundary Crossing Sorting
-  - Ability to sort list by boundary crossing times
+  - Ability to sort list by boundary crossing times - Works, but requires secondary sorting method for aircraft that are inside the airspace
   - Also can now change the parameter that decides if an entry is input into the EDST. This should be 30min or less from the boundary.
 
 - [X] `Done.` Remarks Toggle
@@ -126,13 +126,13 @@ The following is a list of features that we are considering or actively working 
 
 The following is a list of things that aren't working exactly the way they should.
 
-- [ ] Copy to Clipboard for "Previous Route"
+- [x] Copy to Clipboard for "Previous Route" - **Fixed**
   - When the user selects to amend the route to the Previous Route, the route should copy to the clipboard.
 
-- [ ] Duplicate Fixes in the Direct-To-Fix Menu
+- [ ] Duplicate Fixes in the Direct-To-Fix Menu - *Should be fixed, please report any errors on the feedback form*
   - There are times when there are duplicate entries of a fix in the Route Menu.
 
-- [ ] Entry jumps to Normal Posting Area when checking Remarks
+- [x] Entry jumps to Normal Posting Area when checking Remarks - **Fixed**
   - Selecting the Remarks icon clears the "N" icon and therefore puts them up to the normal positing area. However, selecting the remarks icon should only clear the N if the posting mode is in "Automatic".
 
 - [ ] Clearing "N" upon selecting the FLID.
