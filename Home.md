@@ -141,5 +141,11 @@ The following is a list of things that aren't working exactly the way they shoul
 - [ ] Preferred routing is incorrect a lot of the times
   - This will continue to happen until we complete further testing, get newer routing data, and get FE's access to the system.
 
+- [ ] VFR Flights are not suppose to be in the EDST
+  - A real world VFR flight plan does not get passed to the NAS Flight Data system, but rather just to the FSS. Therefore, seeing entries popup in the EDST for a VFR departure is a little strange. I would suggest not having a VFR aircraft be added to the EDST unless ATC has amended flight data or assigned a beacon code.
+
+- [ ] FRD is inaccurate most of the time
+  - The FRDs are regularly pretty far off (up to about 25 miles) at times.
+
 
 **MORE TO ADD LATER**...
