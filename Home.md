@@ -116,6 +116,9 @@ The following is a list of features that we are considering or actively working 
 - [x] `Done` - VCI Toggle Command
   - VCI is toggled on/off by the following command: //`AID`
 
+- [x] OUTAGE menu
+  - Should display general errors when trying to sync or get data.
+
 
 ---
 
