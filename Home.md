@@ -79,13 +79,7 @@ The following is a list of features that we are considering or actively working 
   - Bring Raaj Patel and Mike Evans in as consultants for this one, as they may already have this logic completed for the most part.
 
 - [ ] Boundary Crossing Sorting
-  - Ability to sort list by boundary crossing times - Works, but requires secondary sorting method for aircraft that are inside the airspace
-  - Also can now change the parameter that decides if an entry is input into the EDST. This should be 30min or less from the boundary.
-
-- [X] `Done.` Remarks Toggle
-  - Asterisk on the left of the route and highlight yellow if a new entry is made to the EDST and they have remarks.
-  - Click on asterisk to display remarks instead of route string.
-  - Asterisk turns back gray once remarks are viewed.
+  - Ability to sort list by boundary crossing times - Works, but requires secondary sorting method for aircraft that are inside the airspace. This should be 30min or less from the boundary.
 
 - [ ] Feature Explanations `partially complete. requires more buttons and areas to be explained`
   - When the user holds down "SHIFT" and then hovers their cursor over a button or area of significance that is not easily interpreted, have a quick explanation pop-up about that button or feature.
@@ -107,11 +101,12 @@ The following is a list of features that we are considering or actively working 
     - Put a FlightAware ICON next to the VATSIM ICON. This will take the user to the flight aware route analyzer for this flight.
 	- Put a Skyvector ICON next to the other ICONs. This will take the user to the skyvector page and will auto-fill the flight plan data with the current data in the EDST.
 
-- [x] `Done` - VCI Toggle Command
-  - VCI is toggled on/off by the following command: //`AID`
+- [ ] Copy Route to clipboard without amending
+  - We should have a way to copy the full route (including FRD if there is one) to the clipboard without having to first amend it.
+  - This should be able to be done via the Route menu or the ACL. Something like CTRL+R-Click would be nice. Whatever it is, make sure it is the same for both menus.
 
-- [x] OUTAGE menu
-  - Should display general errors when trying to sync or get data.
+- [ ] Toggle VATSIM route format from ACL with no remarks icon
+  - When there is no remarks icon, we currently cannot right click where the icon was to toggle the VATSIM route.
 
 
 ---
@@ -123,14 +118,8 @@ The following is a list of features that we are considering or actively working 
 
 The following is a list of things that aren't working exactly the way they should.
 
-- [x] Copy to Clipboard for "Previous Route" - **Fixed**
-  - When the user selects to amend the route to the Previous Route, the route should copy to the clipboard.
-
 - [ ] Duplicate Fixes in the Direct-To-Fix Menu - *Should be fixed, please report any errors on the feedback form*
   - There are times when there are duplicate entries of a fix in the Route Menu.
-
-- [x] Entry jumps to Normal Posting Area when checking Remarks - **Fixed**
-  - Selecting the Remarks icon clears the "N" icon and therefore puts them up to the normal positing area. However, selecting the remarks icon should only clear the N if the posting mode is in "Automatic".
 
 - [ ] Clearing "N" upon selecting the FLID.
   - While in Sort Mode = Auto, the N clears when you select the FLID immediately, however, this should only happen after the user double clicks the FLID.
@@ -143,6 +132,9 @@ The following is a list of things that aren't working exactly the way they shoul
 
 - [ ] FRD is inaccurate most of the time
   - The FRDs are regularly pretty far off (up to about 25 miles) at times.
+
+- [ ] VCI //AID command only works if you do //FLID.
+  - AID includes CID, FLID (callsign), and assigned beacon code. If we had to choose to drop one, drop beacon code. The most commonly used command is //CID.
 
 
 **MORE TO ADD LATER**...
