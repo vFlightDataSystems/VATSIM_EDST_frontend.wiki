@@ -18,6 +18,8 @@ If I have missed you, please write a PM to Milan or Kyle to be added to this lis
   - Advisor
 - [ ] John Lewis
   - VCI icon creation
+- [ ] Sawyer Sudit
+  - Skyvector and Flightaware icon creation
 
 
 
