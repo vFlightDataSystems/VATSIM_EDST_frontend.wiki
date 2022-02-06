@@ -118,9 +118,6 @@ The following is a list of features that we are considering or actively working 
 
 The following is a list of things that aren't working exactly the way they should.
 
-- [ ] Duplicate Fixes in the Direct-To-Fix Menu - *Should be fixed, please report any errors on the feedback form*
-  - There are times when there are duplicate entries of a fix in the Route Menu.
-
 - [ ] Clearing "N" upon selecting the FLID.
   - While in Sort Mode = Auto, the N clears when you select the FLID immediately, however, this should only happen after the user double clicks the FLID.
 
