@@ -81,7 +81,7 @@ The following is a list of features that we are considering or actively working 
 - [ ] Boundary Crossing Sorting
   - Ability to sort list by boundary crossing times - Works, but requires secondary sorting method for aircraft that are inside the airspace. This should be 30min or less from the boundary.
 
-- [ ] Feature Explanations `partially complete. requires more buttons and areas to be explained`
+- [ ] `partially complete. requires more buttons and areas to be explained` Feature Explanations
   - When the user holds down "SHIFT" and then hovers their cursor over a button or area of significance that is not easily interpreted, have a quick explanation pop-up about that button or feature.
 
 - [ ] Preferred routing customization per ARTCC
