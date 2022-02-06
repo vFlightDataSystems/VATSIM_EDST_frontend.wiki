@@ -65,16 +65,8 @@ The following is a list of features that we are considering or actively working 
     - This is done by analyzing the route, normal climb rates, and DP altitude restrictions.
 	- If there is no SID, the aircraft will spawn in the Departure List of the CENTER sector that has that airport in it's surface area.
 
-- [X] `Done` Toggle between actual filed routing vs EDST parsed routing
-  - Right Click in the Remarks asterisk box to toggle.
-  - VATSIM Icon in the Route Menu to toggle
-
-- [X] `Done.` Easy Copy to Clipboard Routes
-  - Once the user amends a routing via either a click on a waypoint, or typing in the route menu and selecting ENTER, or selecting "AMEND" in the plan display, the route string (including FRD should copy to the users computer clipboard so they can then go past it into the routing section of the aircraft in the RADAR client.
-  - Right clicking on the FRD in the Route menu will copy only the FRD to the clipboard.
-
-- [X] `Done.` Appropriate Route-Change syncing
-  - Check and sync flight plan data (altitude, routing, etc...) every 15 seconds with the VATSIM network data. If user amends any data via vEDST, stop syncing with that aircraft for at least 1min before syncing that flight again. This will give the user time to make the actual change on the network.
+- [ ] Appropriate Flight Data Change syncing
+  - Check and sync flight plan data (altitude, equipment type and suffix codes, DEP/ARR airport codes, etc...) every 15 seconds with the VATSIM network data. If user amends any data via vEDST, stop syncing with that aircraft for at least 1min before syncing that flight again. This will give the user time to make the actual change on the network.
 
 - [ ] Window sizing
   - Scaling should remain consistent for a certain monitor size or higher. (This may already be the case)
