@@ -96,7 +96,7 @@ The following is a list of features that we are considering or actively working 
       - (e) altitude can be specified
       - (f) FE notes for each route, ie `PBI TEC RTE` / `PROP ONLY` / `AOB 160 ONLY` / `AOB 110 OR TPAZ DEP ONLY`
 
-- [ ] Route Menu VATSIM Helpers - `almost done, need Icons`
+- [ ] `almost done, need Icons` - Route Menu VATSIM Helpers
   - When opening the route menu:
     - Put a FlightAware ICON next to the VATSIM ICON. This will take the user to the flight aware route analyzer for this flight.
 	- Put a Skyvector ICON next to the other ICONs. This will take the user to the skyvector page and will auto-fill the flight plan data with the current data in the EDST.
