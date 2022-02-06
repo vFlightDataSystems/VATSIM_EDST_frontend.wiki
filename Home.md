@@ -133,5 +133,8 @@ The following is a list of things that aren't working exactly the way they shoul
 - [ ] VCI //AID command only works if you do //FLID.
   - AID includes CID, FLID (callsign), and assigned beacon code. If we had to choose to drop one, drop beacon code. The most commonly used command is //CID.
 
+- [ ] Voice capabilities /R vs (R)
+  - If the voice capabilities of an aircraft is /R, it still shows as (R) after the callsign.
+
 
 **MORE TO ADD LATER**...
