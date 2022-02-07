@@ -125,9 +125,6 @@ The following is a list of things that aren't working exactly the way they shoul
 - [ ] FRD is inaccurate most of the time
   - The FRDs are regularly pretty far off (up to about 25 miles) at times.
 
-- [ ] VCI //AID command only works if you do //FLID.
-  - AID includes CID, FLID (callsign), and assigned beacon code. If we had to choose to drop one, drop beacon code. The most commonly used command is //CID.
-
 - [ ] Voice capabilities /R vs (R)
   - If the voice capabilities of an aircraft is /R, it still shows as (R) after the callsign.
 
