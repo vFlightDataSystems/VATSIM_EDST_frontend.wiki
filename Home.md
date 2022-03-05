@@ -106,9 +106,6 @@ The following is a list of features that we are considering or actively working 
 
 The following is a list of things that aren't working exactly the way they should.
 
-- [ ] Clearing "N" upon selecting the FLID.
-  - While in Sort Mode = Auto, the N clears when you select the FLID immediately, however, this should only happen after the user double clicks the FLID.
-
 - [ ] Preferred routing is incorrect a lot of the times
   - This will continue to happen until we complete further testing, get newer routing data, and get FE's access to the system.
 
