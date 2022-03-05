@@ -118,5 +118,8 @@ The following is a list of things that aren't working exactly the way they shoul
 - [ ] Voice capabilities /R vs (R)
   - If the voice capabilities of an aircraft is /R, it still shows as (R) after the callsign.
 
+- [ ] Yellow box around Remarks * icon
+  - There should be no box.
+
 
 **MORE TO ADD LATER**...
