@@ -38,7 +38,6 @@ The following is a list of features that we are considering or actively working 
   - Until then, maybe we can have our own closed beta and use Google Log-in with our own database of who has access and what kind.
 
 - [ ] GUI for users to select their ARTCC and sectors.
-  - EDST data should only display for selected sectors
   - Only a single person should be allowed to own a sector unless that second person is indicated as a D-Side/Controller Assistant. Data should be identical between these two controllers.
   - TMU or another controller should be able to monitor sector data but not specifics such as specific conflict detection, free text area notes, VCI, Posting area, etc...
   - If an entry is made into the EDST as if the the aircraft was suppose to enter the selected sectors, but now has changed course and altitude and will no longer enter, the entry should gray out.
