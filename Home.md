@@ -65,11 +65,7 @@ The following is a list of features that we are considering or actively working 
     - This is done by analyzing the route, normal climb rates, and DP altitude restrictions.
 	- If there is no SID, the aircraft will spawn in the Departure List of the CENTER sector that has that airport in it's surface area.
 
-- [ ] Appropriate Flight Data Change syncing
-  - Check and sync flight plan data (altitude, equipment type and suffix codes, DEP/ARR airport codes, etc...) every 15 seconds with the VATSIM network data. If user amends any data via vEDST, stop syncing with that aircraft for at least 1min before syncing that flight again. This will give the user time to make the actual change on the network.
-
 - [ ] Window sizing
-  - Scaling should remain consistent for a certain monitor size or higher. (This may already be the case)
   - ACL and DEP list should size and move independently.
 
 - [ ] Refreshing of page should have option to keep old data
@@ -80,9 +76,6 @@ The following is a list of features that we are considering or actively working 
 
 - [ ] Boundary Crossing Sorting
   - Ability to sort list by boundary crossing times - Works, but requires secondary sorting method for aircraft that are inside the airspace. This should be 30min or less from the boundary.
-
-- [ ] `partially complete. requires more buttons and areas to be explained` Feature Explanations
-  - When the user holds down "SHIFT" and then hovers their cursor over a button or area of significance that is not easily interpreted, have a quick explanation pop-up about that button or feature.
 
 - [ ] Preferred routing customization per ARTCC
   - A UI should be created for ARTCC FEs and management to suppress, create, or edit the preferred routing data bases (including AAR/ADR/PFR).
@@ -118,9 +111,6 @@ The following is a list of things that aren't working exactly the way they shoul
 
 - [ ] Preferred routing is incorrect a lot of the times
   - This will continue to happen until we complete further testing, get newer routing data, and get FE's access to the system.
-
-- [ ] VFR Flights are not suppose to be in the EDST
-  - A real world VFR flight plan does not get passed to the NAS Flight Data system, but rather just to the FSS. Therefore, seeing entries popup in the EDST for a VFR departure is a little strange. I would suggest not having a VFR aircraft be added to the EDST unless ATC has amended flight data or assigned a beacon code.
 
 - [ ] FRD is inaccurate most of the time
   - The FRDs are regularly pretty far off (up to about 25 miles) at times.
