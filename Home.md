@@ -37,6 +37,11 @@ The following is a list of features that we are considering or actively working 
   - VATSIM/USA SSO would be ideal but we may have to wait on that until we have proper recognition from these organizations.
   - Until then, maybe we can have our own closed beta and use Google Log-in with our own database of who has access and what kind.
 
+- [ ] QU command
+  - Syntax: QU <FIX> <AID>
+  - Will clear the aircraft direct to that fix. Same as Route Menu>Amend>Direct-to-Fix selection.
+  - Should copy route string to clipboard as well.
+
 - [ ] GUI for users to select their ARTCC and sectors.
   - Only a single person should be allowed to own a sector unless that second person is indicated as a D-Side/Controller Assistant. Data should be identical between these two controllers.
   - TMU or another controller should be able to monitor sector data but not specifics such as specific conflict detection, free text area notes, VCI, Posting area, etc...
