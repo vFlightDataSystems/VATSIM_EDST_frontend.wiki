@@ -38,7 +38,7 @@ The following is a list of features that we are considering or actively working 
   - Until then, maybe we can have our own closed beta and use Google Log-in with our own database of who has access and what kind.
 
 - [ ] QU command
-  - Syntax: QU <FIX> <AID>
+  - Syntax: `QU <FIX> <AID>`
   - Will clear the aircraft direct to that fix. Same as Route Menu>Amend>Direct-to-Fix selection.
   - Should copy route string to clipboard as well.
 
