@@ -116,8 +116,5 @@ The following is a list of things that aren't working exactly the way they shoul
 - [ ] FRD is inaccurate most of the time
   - The FRDs are regularly pretty far off (up to about 25 miles) at times.
 
-- [ ] Yellow box around Remarks * icon
-  - There should be no box.
-
 
 **MORE TO ADD LATER**...
