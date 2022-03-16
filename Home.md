@@ -117,4 +117,26 @@ The following is a list of things that aren't working exactly the way they shoul
   - The FRDs are regularly pretty far off (up to about 25 miles) at times.
 
 
-**MORE TO ADD LATER**...
+
+---
+
+
+
+# vEDST CHANGE LOG
+
+
+The following is a list of changes as they are pushed to the live server that have an effect on the end user.
+Date is in zulu (DDMMMYYYY)
+Dates will multiple changes are indicated with a decimal and then the change number after the date. (DDMMMYYYY.2)
+
+**01FEB1781**<br/>
+-Instead of doing a normal `<br/>` command, you can simply do a double space to make it go to the next line like this.  
+-ya... this is such a good test.
+
+**01JAN1772.2**<br/>
+-This is a test change that happened on the same day as the last change.<br/>
+-ya... this is such a good test.
+
+**01JAN1772**<br/>
+-Test change<br/>
+-another test change
