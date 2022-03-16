@@ -125,8 +125,8 @@ The following is a list of things that aren't working exactly the way they shoul
 # vEDST CHANGE LOG
 
 
-The following is a list of changes as they are pushed to the live server that have an effect on the end user.
-Date is in zulu (DDMMMYYYY)
+The following is a list of changes as they are pushed to the live server that have an effect on the end user.  
+Date is in zulu (DDMMMYYYY)  
 Dates will multiple changes are indicated with a decimal and then the change number after the date. (DDMMMYYYY.2)
 
 **01FEB1781**<br/>
