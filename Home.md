@@ -22,6 +22,7 @@ If I have missed you, please write a PM to Milan or Kyle to be added to this lis
   - Skyvector and Flightaware icon creation
 - [ ] Cian Ormond
   - Assisted in ZLC profile data.
+  - Flight Strip printing.
 
 
 
