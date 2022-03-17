@@ -42,7 +42,7 @@ The following is a list of features that we are considering or actively working 
   - VATSIM/USA SSO would be ideal but we may have to wait on that until we have proper recognition from these organizations.
   - Until then, maybe we can have our own closed beta and use Google Log-in with our own database of who has access and what kind.
 
-- [ ] QU command
+- [x] QU command - ***done***
   - Syntax: `QU <FIX> <AID>`
   - Will clear the aircraft direct to that fix. Same as Route Menu>Amend>Direct-to-Fix selection.
   - Should copy route string to clipboard as well.
@@ -101,9 +101,6 @@ The following is a list of features that we are considering or actively working 
 - [ ] Copy Route to clipboard without amending
   - We should have a way to copy the full route (including FRD if there is one) to the clipboard without having to first amend it.
   - This should be able to be done via the Route menu or the ACL. Something like CTRL+R-Click would be nice. Whatever it is, make sure it is the same for both menus.
-
-- [ ] Toggle VATSIM route format from ACL with no remarks icon
-  - When there is no remarks icon, we currently cannot right click where the icon was to toggle the VATSIM route.
 
 
 ---
